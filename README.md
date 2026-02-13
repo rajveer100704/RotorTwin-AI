@@ -13,7 +13,15 @@ industrial-quality architecture.
 
 ---
 
-## 🏗️ System Architecture
+## � Live Demo
+
+| Service | URL |
+|---------|-----|
+| **Frontend** | [https://rotor-twin-ai.vercel.app](https://rotor-twin-ai.vercel.app) |
+| **Backend API** | [https://rotortwin-ai.onrender.com](https://rotortwin-ai.onrender.com) |
+| **API Docs** | [https://rotortwin-ai.onrender.com/docs](https://rotortwin-ai.onrender.com/docs) |
+
+## �🏗️ System Architecture
 
 ```mermaid
 graph LR
