@@ -33,7 +33,7 @@ class Settings(BaseSettings):
 
     # ── Model Defaults ──
     DEFAULT_N_ESTIMATORS: int = 100
-    DEFAULT_N_SAMPLES: int = 10000
+    DEFAULT_N_SAMPLES: int = 3000
     DEFAULT_NOISE_LEVEL: float = 0.05
 
     # ── Physics Constants ──

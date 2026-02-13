@@ -99,7 +99,7 @@ def train_model(req: TrainRequest = TrainRequest()):
     model.save(str(settings.MODEL_PATH))
 
     # Train uncertainty estimator (so diagnostics + power curve CI work immediately)
-    ue = UncertaintyEstimator(n_estimators=5, base_estimators=50)
+    ue = UncertaintyEstimator(n_estimators=5, base_estimators=20)
     ue.train(X, y)
     logger.info("Uncertainty estimator trained and ready.")
 
