@@ -123,4 +123,17 @@ app.include_router(optimize_router)
 app.include_router(diagnostics_router)
 app.include_router(health_router)
 app.include_router(train_router)
+app.include_router(train_router)
 app.include_router(model_stats_router)
+
+
+# ── Root endpoint ──
+@app.get("/")
+def read_root():
+    """Root endpoint to verify API is running."""
+    return {
+        "message": "Welcome to RotorTwin AI API",
+        "docs": "/docs",
+        "status": "running",
+        "version": settings.APP_VERSION,
+    }
